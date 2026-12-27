@@ -7,23 +7,23 @@ So we made a skill that takes work off the boss.
 | Skill | What it does |
 |---|---|
 | [hand-it-off](hand-it-off/SKILL.md) | Sorts your to-do list, then finishes the first task |
-| [one-star-review](one-star-review/SKILL.md) ([한국어](one-star-review/SKILL.ko.md)) | Name a product, get 20 real complaints from buyers, and what to fix before you sell |
+| [top-complaint](top-complaint/SKILL.md) ([한국어](top-complaint/SKILL.ko.md)) | Name a product, and the complaint most buyers share becomes the first line of your product page |
 
 **Claude Code:** copy the skill's folder into `~/.claude/skills/`
 
 **ChatGPT or anything else:** paste `SKILL.md`, then your to-do list or the product name
 
-## Why one-star-review
+## Why top-complaint
 
-Most buyers don't tell you why they left. They tell the review section.
+Your best headline is the thing everyone already complains about.
 
-We typed "electric hand warmer". In under 3 minutes it came back with 20 complaints and a link for each one.
+We typed "bedroom night light" (in Korean). In under 3 minutes it read 30 complaints from 14 products and counted them. The top one, from 9 of the 30: it's too bright.
 
-One of them said it kept switching on inside a bag. One person out of 20, and the skill put it first and said don't sell until it's fixed.
+Most product pages still say "a soft glow for your own bedroom". The skill wrote "수면등인데, 잘 땐 너무 밝죠?" ("It's a sleep light. Too bright to sleep, right?")
 
 ## 한국어
 
-팔고싶은 물건 이름만 넣으면 먼저 산 사람들 불만을 찾아서 뭘 바꾸고 팔아야 하는지 알려주는 스킬이에요. [SKILL.ko.md](one-star-review/SKILL.ko.md)를 통째로 복사해서 챗GPT나 클로드에 붙이고, 그 아래에 물건 이름을 적으세요.
+상품 이름만 넣으면 먼저 산 사람들 불만을 모아서 세고, 제일 많은 불만을 상세페이지 첫줄로 바꿔주는 스킬이에요. [SKILL.ko.md](top-complaint/SKILL.ko.md)를 통째로 복사해서 챗GPT나 클로드에 붙이고, 그 아래에 물건 이름을 적으세요.
 
 We test every skill before we post it.
 
